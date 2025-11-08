@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Damma zom? – Teilnehmende Betriebe & Preise</title>
+  <meta name="description" content="Alle teilnehmenden Betriebe und Gewinne der Damma zom?-Aktion auf einen Blick." />
+  <meta property="og:title" content="Damma zom?" />
+  <meta property="og:description" content="Alle teilnehmenden Betriebe und Preise auf einen Blick." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Damma+zom%3F" />
+  <style>
+    :root{
+      --bg:#0A1172; /* Navy Blau */
+      --card:#161d8c; /* etwas hellerer Blauton für Karten */
+      --text:#ffffff; /* weiße Schrift */
+      --muted:#d1d5db; /* hellgraue Akzente */
+      --accent:#a5b4fc; /* weiches hellblau für Akzente */
+      --chip:#2a34b1; /* dunkler blauer Chip-Hintergrund */
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans',sans-serif;background:linear-gradient(180deg,var(--bg),#11188f);color:var(--text)}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:12px;background:radial-gradient(circle at 30% 30%, var(--accent), #4f5fe8);box-shadow:0 10px 30px rgba(165,180,252,.35)}
+    h1{font-size:clamp(1.4rem,1.2rem+1.2vw,2rem);margin:0}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0.05));border:1px solid rgba(255,255,255,.2);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+    .hero{margin-top:20px;padding:20px}
+    .hero p{margin:.4rem 0;color:var(--text)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .chip{padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid rgba(255,255,255,.25);font-size:.9rem;color:var(--text)}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+    @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+    .section{padding:18px}
+    .section h2{margin:0 0 10px 0;font-size:1.2rem}
+    .list{display:grid;gap:10px}
+    .item{padding:14px;border-radius:12px;background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,.25)}
+    .item b{display:block;color:var(--text)}
+    .muted{color:var(--muted)}
+    .footer{margin:28px 0 12px 0;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+    .notice{font-size:.9rem;color:var(--muted)}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Damma zom?</h1>
+          <div class="chips">
+            <span class="chip">Start Sommer 2026</span>
+            <span class="chip">Ort: Rauris</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero card">
+      <p><strong>Damma zom</strong> – das sind Jugendliche zwischen 12 und 18 Jahren, die in ihrer Freizeit richtig was bewegen!</p>
+      <p>Ihr habt Lust auf Action, wollt Spaß haben und dabei trotzdem etwas Gutes für andere tun? Dann seid ihr bei <strong>Damma zom</strong> genau richtig!</p>
+      <p>Ob jung oder alt – ihr sorgt mit eurem Einsatz dafür, dass sich alle in der Gemeinde wohlfühlen.</p>
+      <p>Als <strong>Damma zom</strong> kannst du dich in xxxx verschiedenen Bereichen engagieren und zeigen, was in dir steckt!</p>
+    </section>
+
+    <div class="grid">
+      <section class="section card">
+        <h2>Teilnehmende Betriebe</h2>
+        <div class="list" id="betriebe">
+          <div class="item"><b>Bald verfügbar</b><span class="muted">Die Liste der teilnehmenden Betriebe wird hier laufend ergänzt. Schau bald wieder vorbei!</span></div>
+          <div class="item"><b>Platzhalter</b><span class="muted">xxxxxxxx, 5661 Rauris</span></div>
+          <div class="item"><b>Platzhalter</b><span class="muted">xxxxxxx, 5661 Rauris</span></div>
+        </div>
+      </section>
+
+      <section class="section card">
+        <h2>Preise</h2>
+        <div class="list" id="preise">
+          <div class="item"><b>Wird noch bekanntgegeben</b><span class="muted">Die Preise der Aktion werden hier veröffentlicht, sobald sie final sind.</span></div>
+          <div class="item"><b>Platzhalter</b><span class="muted">Das ist ein Platzhalter</span></div>
+          <div class="item"><b>Platzhalter</b><span class="muted">Das ist ein Platzhalter</span></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section card">
+      <h2>Teilnahme & Rechtliches</h2>
+      <div class="list">
+        <div class="item">
+          <b>So funktioniert's</b>
+          <div class="muted">Du willst mitmachen? Such dir einfach den Bereich aus, wo du dich engagieren willst, und ruf die zuständige Kontaktperson an. Gemeinsam legt ihr fest, wann du helfen möchtest – maximal 2 Stunden pro Tag.<br><br>Für jede Stunde bekommst du einen Punkt auf deiner Damma zom-Punktekarte. Und das Beste: Jeder Punkt bringt dich einer coolen Belohnung für dein Engagement näher! </div>
+        </div>
+        <div class="item">
+          <b>Teilnahmebedingungen</b>
+          <div class="muted">Für Kinder und Jugendliche bis 18 Jahre. Keine Barauszahlung. Der Rechtsweg ist ausgeschlossen.</div>
+        </div>
+        <div class="item">
+          <b>Impressum & Datenschutz</b>
+          <div class="muted">Bitte füge hier euer Impressum und einen Link zur Datenschutzerklärung ein (in AT besteht Impressumspflicht).</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>© 2025 Damma zom • Letzte Aktualisierung: 07.11.2025</span>
+      <span>Kontakt: <a href="mailto:kontakt@damma-zom.at">kontakt@damma-zom.at</a></span>
+    </div>
+  </div>
+</body>
+</html>
